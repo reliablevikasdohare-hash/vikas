@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimized Website with Chatbot</title>
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Optimized Website</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Our Services</h2>
+            <img src="service.jpg" alt="Description of service" loading="lazy">
+            <p>Details about services offered.</p>
+        </section>
+        <section>
+            <h2>Chatbot</h2>
+            <div id="chatbot">
+                <p>Chatbot loading...</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Footer Content</p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Code to initialize chatbot
+            const chatbot = document.getElementById('chatbot');
+            chatbot.innerHTML = '<p>Chatbot is now active!</p>';
+        });
+    </script>
+</body>
+</html>
